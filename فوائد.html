@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فوائد البرمجة الهيكلية</title>
+    <link rel="icon" href="icon.png">
+   <style>
+   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ 
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(45deg, #ff7f50, #ff6347, #ff4500);
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+ header {
+    background: #1e2a47;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff6347;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 3rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+#eeee{
+color: blue;    
+}
+header nav {
+    margin-top: 20px;
+}
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    list-style-type: none;
+    padding: 0;
+}
+
+header nav ul li {
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 10px 20px;
+    border-radius: 30px;
+    background: #ff6347;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: #ff4500;
+    transform: scale(1.1);
+}
+
+ 
+main {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+main h2 {
+    font-size: 2.5rem;
+    color: #333333;
+    margin-bottom: 30px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 20px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    width: 80%;
+}
+
+section h3 {
+    font-size: 1.8rem;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+section p {
+    font-size: 1.1rem;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+ 
+button {
+    background-color: #ff6347;
+    color: white;
+    font-size: 1.1rem;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff4500;
+    transform: scale(1.05);
+}
+
+ 
+footer {
+    background-color: #1e2a47;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1rem;
+    margin-top: 30px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+}
+
+footer p {
+    margin: 0;
+}
+
+ 
+.hidden {
+    display: none;
+}
+
+.fade-in {
+    opacity: 1;
+    transition: opacity 1s ease-in-out;
+}
+
+.animate-box {
+    opacity: 0;
+}
+
+.animate-box.fade-in {
+    opacity: 1;
+}
+
+ 
+.column {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.column .col {
+    flex: 1 1 calc(33% - 20px);
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.column .col:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.column .col h3 {
+    font-size: 1.5rem;
+    color: #333333;
+}
+
+.column .col p {
+    font-size: 1rem;
+    color: #666666;
+}
+
+ 
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-up {
+    animation: fadeInUp 1s ease-out forwards;
+}
+
+ 
+@media only screen and (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    .column {
+        flex-direction: column;
+    }
+
+    .column .col {
+        flex: 1 1 100%;
+    }
+
+    button {
+        width: 100%;
+        padding: 15px 0;
+    }
+}
+   </style>
+  
+</head>
+<body>
+    <header>
+        <h1>فوائد البرمجة الهيكلية</h1>
+        <nav>
+            <ul>
+                <li><a href="#intro">مقدمة</a></li>
+                <li><a href="#benefits">فوائد البرمجة الهيكلية</a></li>
+                <li><a href="#examples">أمثلة تطبيقية</a></li>
+                <li><a href="#conclusion">الخاتمة</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="intro">
+            <h2>مقدمة</h2>
+            <p>
+                البرمجة الهيكلية هي واحدة من الأساليب الأكثر استخداماً في تطوير البرمجيات، 
+                حيث تساعد على تحسين كتابة الأكواد وصيانتها بطرق مبتكرة ومبسطة.
+            </p>
+            <button onclick="toggleContent('introDetails')">اقرأ المزيد</button>
+            <div id="introDetails" class="hidden">
+                <p>
+                    تعتمد البرمجة الهيكلية على تقسيم البرامج إلى وحدات صغيرة وواضحة، مما يقلل من التعقيد ويسهل القراءة والصيانة. 
+                    بدأت هذه الفلسفة منذ السبعينيات ولا تزال ركيزة أساسية في البرمجة الحديثة.
+                </p>
+            </div>
+        </section>
+
+       
+        <section id="benefits">
+            <h2>فوائد البرمجة الهيكلية</h2>
+            <p>فيما يلي قائمة تفصيلية بأهم الفوائد التي توفرها البرمجة الهيكلية:</p>
+            <ol>
+                <li>*سهولة القراءة والفهم:*</li>
+                <p>تقسيم الأكواد إلى وحدات صغيرة يجعلها أسهل للفهم والقراءة، حتى للمبرمجين الجدد.</p>
+
+                <li>*تحسين الصيانة:*</li>
+                <p>
+                    البرمجيات تصبح أكثر سهولة في الصيانة حيث يمكن تعديل أجزاء صغيرة من الكود دون التأثير على باقي البرنامج.
+                    بالإضافة إلى ذلك، يقلل هذا من الوقت والجهد المطلوبين لتصحيح الأخطاء.
+                </p>
+
+                <li>*تقليل الأخطاء البرمجية:*</li>
+                <p>
+                    بفضل تنظيم الكود وتجنب استخدام القفزات غير المنظمة مثل <code>GOTO</code>، فإن البرمجة الهيكلية تقلل من الأخطاء البرمجية التي قد تحدث نتيجة للعمليات العشوائية.
+                </p>
+
+                <li>*تحسين الأداء:*</li>
+                <p>
+                    من خلال هيكلة الكود بطرق منهجية، يمكن تحسين الأداء بشكل عام لأن البرنامج يكون أبسط وأكثر تنظيماً.
+                    هذا يؤدي إلى تقليل الاستخدام غير الضروري للموارد وتحسين سرعة التنفيذ.
+                </p>
+
+                <li>*تسهيل التعاون بين الفرق:*</li>
+                <p>
+                    عندما يكون الكود منظماً وفقاً لمبادئ البرمجة الهيكلية، يصبح من الأسهل للمبرمجين المختلفين التعاون معاً على نفس المشروع، حيث يمكن لكل فرد العمل على أجزاء صغيرة ومعزولة من الكود.
+                </p>
+
+                <li>*التوسع والمرونة:*</li>
+                <p>
+                    البرمجة الهيكلية تسمح بمرونة في توسيع البرامج والتعديل عليها، حيث يمكن إضافة وحدات جديدة بسهولة دون التأثير على الأجزاء الأخرى من النظام.
+                </p>
+
+                <li>*استخدام منهجيات متقدمة:*</li>
+                <p>
+                    باستخدام البرمجة الهيكلية، يمكن للمطورين تطبيق تقنيات أخرى مثل البرمجة كائنية التوجه (OOP) والبرمجة الموجهة بالحدث بسهولة أكبر.
+                </p>
+            </ol>
+            <button onclick="toggleContent('detailedBenefits')">عرض المزيد من الفوائد</button>
+            <div id="detailedBenefits" class="hidden">
+                <p>
+                    البرمجة الهيكلية توفر مزيجًا من العديد من الفوائد العملية التي تجعل البرمجيات أكثر استقرارًا وسهولة في الصيانة. 
+                    من بين الفوائد الأخرى تحسين اكتشاف الأخطاء واختبار النظام بشكل أكثر دقة وموثوقية.
+                </p>
+            </div>
+        </section>
+
+     
+        <section id="examples">
+            <h2>أمثلة تطبيقية على البرمجة الهيكلية</h2>
+            <p>لنلقِ نظرة على بعض الأمثلة البسيطة التي تظهر كيف يمكن للبرمجة الهيكلية أن تحسن كتابة الكود:</p>
+            <h3>مثال 1: حساب مجموع رقمين</h3>
+            <pre id="eeee"><code>
+function sum(a, b) {
+    return a + b;
+}
+
+console.log(sum(10, 20));  // Output: 30
+            </code></pre>
+            <p>
+                في هذا المثال، يتم تنفيذ عملية جمع بسيطة بطريقة هيكلية، مما يسهل فهم الكود والنتائج.
+            </p>
+
+            <h3>مثال 2: حساب القيمة المطلقة</h3>
+            <pre id="eeee"><code>
+function absoluteValue(x) {
+    if (x < 0) {
+        return -x;
+    } else {
+        return x;
+    }
+}
+
+console.log(absoluteValue(-10));  // Output: 10
+console.log(absoluteValue(5));    // Output: 5
+            </code></pre>
+            <p>
+                يتم استخدام الجملة الشرطية لتنفيذ عملية حساب القيمة المطلقة، مما يبسط منطق البرنامج.
+            </p>
+        </section>
+
+       
+        <section id="conclusion">
+            <h2>الخاتمة</h2>
+            <p>
+                البرمجة الهيكلية هي طريقة قوية وفعالة لتنظيم وتبسيط الكود البرمجي، مما يساهم في تحسين جودته وسهولة صيانته. 
+                من خلال الاستفادة من المبادئ الأساسية مثل تقسيم الكود إلى وحدات صغيرة، يمكن للمطورين تحسين الإنتاجية والتعاون بين الفرق.
+            </p>
+            <p>
+                في النهاية، البرمجة الهيكلية تتيح للمطورين كتابة برامج أكثر استقرارًا وسهولة في التعديل، مما يجعلها الخيار الأمثل للمشاريع البرمجية الكبرى والصغيرة.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; جميع الحقوق محفوظة. لدى عبدالجبار رمزي</p>
+    </footer>
+    <script>
+       
+function toggleContent(id) {
+    const element = document.getElementById(id);
+    if (element.classList.contains('hidden')) {
+        element.classList.remove('hidden');
+    } else {
+        element.classList.add('hidden');
+    }
+}
+window.addEventListener('scroll', function() {
+    const sections = document.querySelectorAll('section');
+    sections.forEach(function(section) {
+        const rect = section.getBoundingClientRect();
+        if (rect.top < window.innerHeight) {
+            section.classList.add('fade-up');
+        }
+    });
+});
+window.addEventListener
+    </script>
+</body>
+</html>
